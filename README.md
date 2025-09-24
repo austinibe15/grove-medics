@@ -4,8 +4,10 @@ Grove Medics is a medical laboratory and healthcare services company located at 
 # Overview
 # Industry: Healthcare and Medical Laboratory Services
 Location: Choba, Port Harcourt, Rivers State, Nigeria
-# Mission: Deliver accurate, reliable, and customer-focused medical testing and healthcare services
-# Vision: Transform the medical laboratory landscape in Nigeria
+# Mission:
+Deliver accurate, reliable, and customer-focused medical testing and healthcare services
+# Vision: 
+Transform the medical laboratory landscape in Nigeria
 Investment Focus: Capital for equipment, facilities, operations expansion, and technology enablement
 
 
@@ -13,13 +15,17 @@ Investment Focus: Capital for equipment, facilities, operations expansion, and t
 # Services
 Medical Laboratory Testing: Comprehensive routine and specialized laboratory tests including hematology, clinical chemistry, microbiology, serology, and molecular diagnostics to support accurate diagnosis and treatment.
 
-# Pathology Services: Histopathology, cytology, and diagnostic pathology services to support disease detection, prognosis, and treatment planning.
+# Pathology Services: 
+Histopathology, cytology, and diagnostic pathology services to support disease detection, prognosis, and treatment planning.
 
-# Medical Imaging: Diagnostic imaging services such as X-ray, ultrasound, and, where available, advanced imaging modalities to assist in accurate patient assessment and monitoring.
+# Medical Imaging: 
+Diagnostic imaging services such as X-ray, ultrasound, and, where available, advanced imaging modalities to assist in accurate patient assessment and monitoring.
 
-# Dialysis Services: Chronic and acute dialysis support, including hemodialysis and related renal care services, with patient-centered care and monitoring.
+# Dialysis Services: 
+Chronic and acute dialysis support, including hemodialysis and related renal care services, with patient-centered care and monitoring.
 
-# Sensory Therapy: Therapies and assessments related to sensory health, including audiology, vestibular testing, and related rehabilitation services to improve quality of life.
+# Sensory Therapy: 
+Therapies and assessments related to sensory health, including audiology, vestibular testing, and related rehabilitation services to improve quality of life.
 
 # Technologies
 Frontend (Mobile & Web)
