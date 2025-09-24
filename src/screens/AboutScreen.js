@@ -38,7 +38,7 @@ const manager = {
   name: 'Ezenwa Augustine Ibe',  
   title: 'Manager',  
   image: require('../../assets/profile.jpg'),  
-  email: 'austinibe@grovemedics.com',  
+  email: 'grovemedics@gmail.com',  
   phone: '+2347012345678',  
   bio: `Ezenwa Augustine Ibe is a highly skilled professional with a diverse background in both software  
 development and healthcare management. As the Manager of Grove Medics, Augustine  brings a wealth of  
