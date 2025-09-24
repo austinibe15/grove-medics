@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118544970213",
+    "project_id": "grove-medics-app",
+    "storage_bucket": "grove-medics-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118544970213:android:10368ff9ca0df042ea7f0c",
+        "android_client_info": {
+          "package_name": "com.grovemedics.grovemedicsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDov3ExsVESQfXSJhkIdVQcPTXf5BPwoFA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
